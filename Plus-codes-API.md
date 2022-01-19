@@ -132,7 +132,6 @@ These requests would all return:
     "locality": {
       "local_address": "Praia, Cape Verde"
     },
-    "best_street_address": "Ave Machado Santos, Praia, Cape Verde"
   },
   "status": "OK"
 }
@@ -151,7 +150,6 @@ The `plus_code` structure has the following fields:
 *  `global_code` gives the global code for the latitude/longitude
 *  `bounds` provides the bounding box of the code, with the north east and south west coordinates
 *  `location` provides the centre of the bounding box.
-*  `best_street_address` is Google's best guess of the street address. If present, this could be up to 500 meters away from the centre of the code.
 
 If a locality feature near enough and large enough to be used to shorten the code was found, the following fields will also be returned:
 *  `local_code` gives the local code relative to the locality
@@ -161,7 +159,6 @@ If the `ekey` encrypted key is not provided the following fields will not be ret
 *  `local_code`
 *  `locality`
 *  `local_address`
-*  `best_street_address`
 
 ### Locality Requests
 
