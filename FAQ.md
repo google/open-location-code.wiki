@@ -41,6 +41,12 @@ Plus code digital addresses use known address information, like country, state, 
 
 Any city or place name within approximately 30-50 km can be used to recover the original location.
 
+### Reference location dataset
+
+The open source libraries support conversion to/from addresses using the latlng of the reference location. Callers will need to convert place names to/from latlng using a geocoding system.
+
+Providing a global dataset isn't within scope of this project. For a potential free alternative, see [Open Street Map](https://wiki.openstreetmap.org/) and derived geocoding service [Nominatim](https://nominatim.org/).
+
 ### Plus code addresses in Google Maps
 
 Google Maps displays plus code addresses on all entries. It does this by using the location of the business for the plus code, and then using the place name to shorten the plus code to a more convenient form.
