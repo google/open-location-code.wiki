@@ -1,5 +1,11 @@
 This page lists implementations of the Open Location Code library by third parties. This will usually be implementations in languages other than the set in this repository.
 
+These implementations have not been tested or reviewed, and are included here as a convenience.
+
+# Ada
+
+https://github.com/malaise/ada/
+
 # C# (.NET standard)
 
 https://github.com/JonMcPherson/open-location-code
