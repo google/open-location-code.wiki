@@ -35,6 +35,10 @@ One answer is that if latitude and longitude were a practical solution, people w
 
 But latitude and longitude, and many other systems such as MGRS, geocodes, etc, also have the problem that they do not look like addresses. We all know what an address looks like - a collection of references from less detailed to more detailed, typically: country, state, city, street, and house. This hierarchy is important since it makes it easy to determine if something is near or far without having to understand the whole thing. You can tell if it's in a different city without having to know the street name.
 
+### Why is Open Location Code based on latin characters?
+
+We are aware that many of the countries where Open Location Codes will be most useful use non-Latin character sets, such as Arabic, Chinese, Cyrillic, Thai, Vietnamese, etc. We selected Latin characters as the most common second-choice character set in these locations. We considered defining alternative Open Location Code alphabets in each character set, but this would result in codes that would be unusable to visitors to that region, or internationally.
+
 ## Plus code digital addresses
 
 Plus code digital addresses use known address information, like country, state, city, and then use the plus code to provide the final information. Typically converting a plus code to a plus code address removes the first four digits from the code to shorten it to just six digits.
