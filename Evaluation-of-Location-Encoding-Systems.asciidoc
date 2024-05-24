@@ -90,11 +90,6 @@ south poles. Longitude 180 and the poles are acceptable due to the low
 populations but the equator and longitude 0 have multiple population centers
 along them .
 
-A single location can have more than one code, depending on the input
-values, and multiple different codes can decode to the same value. For
-example, "c216ne4" and "c216new" (and others) all decode to the
-same coordinates (45.37 -121.7). 
-
 == Geohash-36
 
 Geohash-36 codes are designed for URLs and electronic storage and
