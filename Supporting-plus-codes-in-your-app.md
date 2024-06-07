@@ -17,7 +17,7 @@ The assumption is that this is being done by a mapping application, that allows 
 
 Global codes can be recognised and extracted from a query using a regular expression:
 
-    /(^|\s)([23456789C][23456789CFGHJMPQRV][23456789CFGHJMPQRVWX]{6}\+[23456789CFGHJMPQRVWX]{2,3})(\s|$)/?i
+    /(^|\s)([23456789C][23456789CFGHJMPQRV][23456789CFGHJMPQRVWX]{6}\+[23456789CFGHJMPQRVWX]{2,7})(\s|$)/?i
 
 This will extract (in capturing group **2**) a global code at the start or end of a string, or enclosed with spaces. It will not match a global code embedded in a string such as "777796RWF8Q+WFFFFFFF". 
 
